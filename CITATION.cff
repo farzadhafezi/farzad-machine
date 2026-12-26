@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the Zenodo preprint."
+title: "From Two-Way Time to Trellis Width: A Hierarchical Physical Representation of Possibility Spaces"
+authors:
+  - family-names: Hafezizadeh
+    given-names: Farzad
+date-released: 2026-12-11
+type: article
+repository-code: "https://github.com/<YOUR-USERNAME>/<REPOSITORY-NAME>"
+doi: 10.5281/zenodo.25075472
+url: "https://zenodo.org/records/25075472"
+abstract: >-
+  This paper introduces a hierarchical computational framework based on
+  Trellis Width as a structural measure of computational complexity in large
+  possibility spaces. The proposed approach builds upon the Two-Way Time
+  model and explores how structured representations of computational
+  possibilities can reduce the effective search space without requiring
+  explicit enumeration of all candidate paths.
